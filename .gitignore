@@ -1,0 +1,35 @@
+# ===== 本地数据：不要上传 =====
+# 真实播放列表 / 订阅源文件（可能包含个人订阅地址、token）
+*.m3u
+*.m3u8
+# 但保留测试用的虚构样例
+!tests/*.m3u
+
+# 订阅链接、账号、密钥类文件
+secrets/
+config.local.*
+*.secret
+*.token
+*.key
+.env
+.env.*
+
+# 解析产物
+output/
+*.parsed.json
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

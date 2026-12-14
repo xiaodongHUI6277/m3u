@@ -1,0 +1,10 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="demo-news-01" tvg-logo="https://example.com/logo/news.png" group-title="示例新闻",示例新闻一台
+https://example.com/live/demo-news-01.m3u8
+#EXTINF:-1 tvg-id="demo-sports-02" tvg-logo="https://example.com/logo/sports.png" group-title="示例体育",示例体育二台
+https://example.com/live/demo-sports-02.m3u8
+#EXTINF:-1 group-title="示例新闻",示例新闻一台
+https://example.com/live/demo-news-01.m3u8
+#EXTINF:-1 group-title="示例纪录",示例纪录三台
+#EXTINF:-1 group-title="示例纪录",示例本地文件台
+file:///tmp/fake-local-stream.ts
